@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+string app_name
+string confidence
+string engine_cloud
+string engine_local
+string error_permission
+string error_recording
+string error_translation
+string high_accuracy_mode
+string select_language
+string start_speaking
+string stop_speaking
+string transcription
+string translation
+style Theme.HybridVoiceToText

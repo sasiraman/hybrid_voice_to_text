@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hybrid Voice to Text</string>
+    <string name="confidence">Confidence</string>
+    <string name="engine_cloud">Cloud Engine</string>
+    <string name="engine_local">Local Engine</string>
+    <string name="error_permission">Microphone permission required</string>
+    <string name="error_recording">Error recording audio</string>
+    <string name="error_translation">Translation failed</string>
+    <string name="high_accuracy_mode">High Accuracy Mode</string>
+    <string name="select_language">Select Input Language</string>
+    <string name="start_speaking">Start Speaking</string>
+    <string name="stop_speaking">Stop Speaking</string>
+    <string name="transcription">Transcription</string>
+    <string name="translation">Translation (English)</string>
+    <style name="Theme.HybridVoiceToText" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
